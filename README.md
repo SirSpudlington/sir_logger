@@ -1,4 +1,4 @@
-# sir_logger
+# `sir_logger`
 
 [![crates.io](https://img.shields.io/crates/v/sir_logger.svg)](https://crates.io/crates/sir_logger) [![docs.rs](https://docs.rs/sir_logger/badge.svg)](https://docs.rs/sir_logger)
 

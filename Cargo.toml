@@ -4,7 +4,6 @@ version = "0.2.1"
 edition = "2021"
 license = "LGPL-2.1"
 keywords = ["logging", "util"]
-homepage = "https://github.com/SirSpudlington/sir_logger"
 repository = "https://github.com/SirSpudlington/sir_logger"
 description = "A simple logging library similar to env_logger"
 readme = "README.md"
@@ -13,7 +12,6 @@ readme = "README.md"
 fern = { version = "^0.7", features = ["colored"] }
 time = { version = "0.3", default-features = false, features = ["formatting"] }
 log = "^0.4"
-tracing = { version = "^0.1", features = ["log"] }
 
 [lints.rust]
 unsafe_code = "warn"
