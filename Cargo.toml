@@ -1,6 +1,6 @@
 [package]
 name = "sir_logger"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 license = "LGPL-2.1"
 keywords = ["logging", "util"]
@@ -10,7 +10,18 @@ description = "A simple logging library similar to env_logger"
 readme = "README.md"
 
 [dependencies]
-fern = { version = "^0.6", features = ["colored"] }
-humantime = "^2.1.0"
-log = "^0.4.0"
+fern = { version = "^0.7", features = ["colored"] }
+time = { version = "0.3", default-features = false, features = ["formatting"] }
+log = "^0.4"
 tracing = { version = "^0.1", features = ["log"] }
+
+[lints.rust]
+unsafe_code = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+dbg_macro = "warn"
+todo = "warn"
+indexing_slicing = "warn"
+undocumented_unsafe_blocks = "warn"
